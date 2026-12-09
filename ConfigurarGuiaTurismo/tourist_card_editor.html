@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <style>
+    :root {
+      --font-sans: Arial, Helvetica, sans-serif;
+      --font-mono: Consolas, monospace;
+
+      --color-text-primary: #111827;
+      --color-text-secondary: #6b7280;
+      --color-text-tertiary: #9ca3af;
+      --color-text-success: #16a34a;
+      --color-text-danger: #dc2626;
+
+      --color-background-primary: #ffffff;
+      --color-background-secondary: #f3f4f6;
+      --color-background-danger: #fef2f2;
+
+      --color-border-secondary: #d1d5db;
+      --color-border-tertiary: #e5e7eb;
+      --color-border-info: #3b82f6;
+      --color-border-danger: #dc2626;
+
+      --border-radius-md: 8px;
+      --border-radius-lg: 12px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      border: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+    }
+
+    #app {
+      padding: 1rem 0;
+      min-height: 400px;
+    }
+
+    .screen {
+      display: none;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    .welcome-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 340px;
+      gap: 2rem;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .welcome-title {
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--color-text-primary);
+    }
+
+    .welcome-sub {
+      font-size: 15px;
+      color: var(--color-text-secondary);
+      max-width: 420px;
+      line-height: 1.6;
+    }
+
+    .welcome-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: var(--color-text-primary);
+      color: var(--color-background-primary);
+      border: none;
+      padding: 10px 24px;
+      border-radius: var(--border-radius-md);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.85;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--color-text-primary);
+      border: 0.5px solid var(--color-border-secondary);
+      padding: 10px 24px;
+      border-radius: var(--border-radius-md);
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-outline:hover {
+      background: var(--color-background-secondary);
+    }
+
+    .btn-sm {
+      background: transparent;
+      border: 0.5px solid var(--color-border-secondary);
+      padding: 5px 12px;
+      border-radius: var(--border-radius-md);
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--color-text-primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-sm:hover {
+      background: var(--color-background-secondary);
+    }
+
+    .btn-danger {
+      border-color: var(--color-border-danger);
+      color: var(--color-text-danger);
+    }
+
+    .btn-danger:hover {
+      background: var(--color-background-danger);
+    }
+
+    .editor-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .editor-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0 14px;
+      border-bottom: 0.5px solid var(--color-border-tertiary);
+      margin-bottom: 16px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .editor-header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .editor-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-text-primary);
+    }
+
+    .editor-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .card-row {
+      background: var(--color-background-primary);
+      border: 0.5px solid var(--color-border-tertiary);
+      border-radius: var(--border-radius-md);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: border-color 0.1s;
+    }
+
+    .card-row:hover {
+      border-color: var(--color-border-secondary);
+    }
+
+    .card-row-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-row-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--color-text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-row-meta {
+      font-size: 12px;
+      color: var(--color-text-tertiary);
+      margin-top: 2px;
+    }
+
+    .card-row-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: var(--color-background-secondary);
+      color: var(--color-text-secondary);
+    }
+
+    .cat-badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: #E6F1FB;
+      color: #0C447C;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: var(--color-text-secondary);
+      border: 0.5px dashed var(--color-border-secondary);
+      border-radius: var(--border-radius-lg);
+    }
+
+    .empty-state i {
+      font-size: 32px;
+      margin-bottom: 12px;
+      display: block;
+      color: var(--color-text-tertiary);
+    }
+
+    .empty-state p {
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .modal-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal {
+      background: var(--color-background-primary);
+      border-radius: var(--border-radius-lg);
+      border: 0.5px solid var(--color-border-tertiary);
+      width: 100%;
+      max-width: 600px;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 0.5px solid var(--color-border-tertiary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-title {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .modal-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+
+    .modal-footer {
+      padding: 14px 20px;
+      border-top: 0.5px solid var(--color-border-tertiary);
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .field-label {
+      font-size: 12px;
+      color: var(--color-text-secondary);
+      margin-bottom: 4px;
+      display: block;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .field-hint {
+      font-size: 11px;
+      color: var(--color-text-tertiary);
+      margin-top: 3px;
+    }
+
+    input[type=text],
+    input[type=url],
+    textarea,
+    select {
+      width: 100%;
+      border: 0.5px solid var(--color-border-secondary);
+      border-radius: var(--border-radius-md);
+      padding: 8px 10px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      background: var(--color-background-primary);
+      color: var(--color-text-primary);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 64px;
+      line-height: 1.5;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: 2px solid var(--color-border-info);
+    }
+
+    .translate-section {
+      background: var(--color-background-secondary);
+      border-radius: var(--border-radius-md);
+      padding: 12px 14px;
+      border: 0.5px solid var(--color-border-tertiary);
+    }
+
+    .translate-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .translate-title {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--color-text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .translate-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .translate-lang {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .lang-tag {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 7px;
+      border-radius: var(--border-radius-md);
+      background: var(--color-background-primary);
+      border: 0.5px solid var(--color-border-secondary);
+      color: var(--color-text-secondary);
+      min-width: 32px;
+      text-align: center;
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    .photos-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .photo-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .photo-row input {
+      flex: 1;
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .link-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .link-row input {
+      flex: 1;
+    }
+
+    .tags-input {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 6px 8px;
+      border: 0.5px solid var(--color-border-secondary);
+      border-radius: var(--border-radius-md);
+      min-height: 38px;
+    }
+
+    .tag-item {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: var(--color-background-secondary);
+      color: var(--color-text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .tag-item button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-text-tertiary);
+      font-size: 14px;
+      line-height: 1;
+      padding: 0;
+    }
+
+    .tag-input-field {
+      border: none;
+      outline: none;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      background: transparent;
+      color: var(--color-text-primary);
+      min-width: 80px;
+      flex: 1;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--color-border-tertiary);
+      border-top-color: var(--color-text-secondary);
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .status-bar {
+      font-size: 12px;
+      color: var(--color-text-secondary);
+      padding: 8px 0;
+      text-align: center;
+    }
+
+    .status-success {
+      color: var(--color-text-success);
+    }
+
+    .status-error {
+      color: var(--color-text-danger);
+    }
+
+    .section-divider {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text-tertiary);
+      font-weight: 500;
+      padding: 4px 0 8px;
+      border-bottom: 0.5px solid var(--color-border-tertiary);
+      margin-bottom: 4px;
+    }
+
+    .json-preview {
+      background: var(--color-background-secondary);
+      border-radius: var(--border-radius-md);
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      white-space: pre-wrap;
+      word-break: break-all;
+      max-height: 300px;
+      overflow-y: auto;
+      border: 0.5px solid var(--color-border-tertiary);
+      color: var(--color-text-secondary);
+    }
+
+    .cat-selector {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .cat-chip {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      border: 0.5px solid var(--color-border-secondary);
+      cursor: pointer;
+      background: var(--color-background-primary);
+      color: var(--color-text-secondary);
+      transition: all 0.1s;
+    }
+
+    .cat-chip.selected {
+      background: var(--color-text-primary);
+      color: var(--color-background-primary);
+      border-color: var(--color-text-primary);
+    }
+
+    .card-checkbox {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      cursor: pointer;
+      accent-color: var(--color-text-primary);
+    }
+
+    .card-selected {
+      border-color: var(--color-border-info) !important;
+      background: #f0f6ff;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app" style="position: relative;">
+    <h2 class="sr-only">Editor de cards para guia turístico — cria, traduz e exporta JSON</h2>
+
+    <div id="screen-welcome" class="screen active">
+      <div class="welcome-hero">
+        <div>
+          <p
+            style="font-size:13px; color:var(--color-text-tertiary); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:8px;">
+            guia turístico</p>
+          <p class="welcome-title">Editor de cards</p>
+          <p class="welcome-sub" style="margin-top:8px;">Crie e gerencie cards de locais com tradução automática para
+            PT,
+            EN e ES. Exporte como JSON compatível com o guia.</p>
+        </div>
+        <div class="welcome-actions">
+          <button class="btn-primary" onclick="startNew()">
+            <i class="ti ti-plus" aria-hidden="true"></i> Novo projeto
+          </button>
+          <label class="btn-outline" style="cursor:pointer;">
+            <i class="ti ti-upload" aria-hidden="true"></i> Importar JSON
+            <input type="file" accept=".json,.js" style="display:none;" onchange="importJSON(event)">
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div id="screen-editor" class="screen">
+      <div class="editor-layout">
+        <div class="editor-header">
+          <div class="editor-header-left">
+            <button class="btn-sm" onclick="showWelcome()" title="Voltar">
+              <i class="ti ti-arrow-left" aria-hidden="true"></i>
+            </button>
+            <span class="editor-title" id="editor-count">0 cards</span>
+          </div>
+          <div class="editor-actions">
+            <button class="btn-sm btn-danger" id="btn-delete-selected" style="display:none;" onclick="deleteSelected()">
+              Excluir selecionados
+            </button>
+            <button class="btn-sm" onclick="openAddModal()">
+              <i class="ti ti-plus" aria-hidden="true"></i> Adicionar card
+            </button>
+            <button class="btn-sm" onclick="showExport()">
+              <i class="ti ti-download" aria-hidden="true"></i> Exportar JSON
+            </button>
+          </div>
+        </div>
+        <div id="cards-list"></div>
+      </div>
+    </div>
+
+    <div id="screen-export" class="screen">
+      <div class="editor-header">
+        <div class="editor-header-left">
+          <button class="btn-sm" onclick="showScreen('editor')">
+            <i class="ti ti-arrow-left" aria-hidden="true"></i> Voltar
+          </button>
+          <span class="editor-title">Exportar JSON</span>
+        </div>
+        <div class="editor-actions">
+          <button class="btn-sm" onclick="copyJSON()"><i class="ti ti-copy" aria-hidden="true"></i> Copiar</button>
+          <button class="btn-primary" onclick="downloadJSON()"><i class="ti ti-download" aria-hidden="true"></i> Baixar
+            .json</button>
+        </div>
+      </div>
+      <div id="json-preview-box" class="json-preview"></div>
+      <p id="export-status" class="status-bar"></p>
+    </div>
+
+    <div id="modal-container"
+      style="display:none; position:absolute; top:0; left:0; right:0; bottom:0; min-height:100%;">
+      <div class="modal-overlay" onclick="handleOverlayClick(event)">
+        <div class="modal" onclick="event.stopPropagation()">
+          <div class="modal-header">
+            <span class="modal-title" id="modal-title">Novo card</span>
+            <button class="btn-sm" onclick="closeModal()"><i class="ti ti-x" aria-hidden="true"></i></button>
+          </div>
+          <div class="modal-body" id="modal-body"></div>
+          <div class="modal-footer">
+            <p id="modal-status" class="status-bar" style="flex:1; text-align:left; padding:0;"></p>
+            <button class="btn-outline" onclick="closeModal()">Cancelar</button>
+            <button class="btn-primary" id="modal-save-btn" onclick="saveCard()">
+              <i class="ti ti-check" aria-hidden="true"></i> Salvar card
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let cards = [];
+    let editingIndex = -1;
+    let photosList = [];
+    let translating = false;
+
+    const CATEGORIES = [
+      { key: 'restaurantes', label: 'Restaurantes', icon: '🍽️' },
+      { key: 'pontos_turisticos', label: 'Pontos turísticos', icon: '📸' },
+      { key: 'parques', label: 'Parques', icon: '🌿' },
+      { key: 'shoppings', label: 'Shoppings', icon: '🛍️' },
+      { key: 'hoteis', label: 'Hotéis', icon: '🏨' },
+      { key: 'cultura', label: 'Cultura', icon: '🎭' },
+      { key: 'farmacia', label: 'Farmácia', icon: '💊' },
+      { key: 'hospital', label: 'Hospital', icon: '🏥' },
+      { key: 'zoologico', label: 'Zoológico', icon: '🦁' },
+      { key: 'agencia_viagem', label: 'Agência de viagem', icon: '✈️' },
+      { key: 'outro', label: 'Outro', icon: '📍' },
+    ];
+
+    function showScreen(id) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      document.getElementById('screen-' + id).classList.add('active');
+      document.getElementById('modal-container').style.display = 'none';
+    }
+
+    function showWelcome() { showScreen('welcome'); }
+
+    function startNew() {
+      cards = [];
+      renderCardsList();
+      showScreen('editor');
+    }
+
+    function importJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          let raw = e.target.result;
+          raw = raw.replace(/^const DATA\s*=\s*/, '').replace(/;?\s*$/, '');
+          const data = JSON.parse(raw);
+          cards = flattenData(data);
+          renderCardsList();
+          showScreen('editor');
+        } catch (err) {
+          alert('Erro ao importar: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function flattenData(data) {
+      const result = [];
+      for (const catKey in data) {
+        const cat = data[catKey];
+        if (cat.subcategories) {
+          for (const subKey in cat.subcategories) {
+            const sub = cat.subcategories[subKey];
+            (sub.places || []).forEach(p => {
+              result.push({ ...p, _category: catKey });
+            });
+          }
+        } else if (cat.places) {
+          (cat.places || []).forEach(p => {
+            result.push({ ...p, _category: catKey });
+          });
+        }
+      }
+      return result;
+    }
+
+    let selectedIndices = new Set();
+
+    function toggleSelectMode() {
+      selectedIndices.clear();
+      renderCardsList();
+    }
+
+    function toggleCardSelect(i, e) {
+      e.stopPropagation();
+      if (selectedIndices.has(i)) selectedIndices.delete(i);
+      else selectedIndices.add(i);
+      renderCardsList();
+    }
+
+    function deleteSelected() {
+      if (!selectedIndices.size) return;
+      if (!confirm(`Excluir ${selectedIndices.size} card(s) selecionado(s)?`)) return;
+      const indices = [...selectedIndices].sort((a, b) => b - a);
+      indices.forEach(i => cards.splice(i, 1));
+      selectedIndices.clear();
+      renderCardsList();
+    }
+
+    function renderCardsList() {
+      const el = document.getElementById('cards-list');
+      const count = cards.length;
+      document.getElementById('editor-count').textContent = count + ' card' + (count !== 1 ? 's' : '');
+      const selBtn = document.getElementById('btn-delete-selected');
+      if (selBtn) {
+        if (selectedIndices.size > 0) {
+          selBtn.style.display = 'flex';
+          selBtn.textContent = `Excluir selecionados (${selectedIndices.size})`;
+        } else {
+          selBtn.style.display = 'none';
+        }
+      }
+      if (!count) {
+        el.innerHTML = '<div class="empty-state"><i class="ti ti-map-pin" aria-hidden="true"></i><p>Nenhum card ainda. Adicione o primeiro local!</p><button class="btn-outline" onclick="openAddModal()"><i class="ti ti-plus" aria-hidden="true" style="margin-right:4px;"></i> Adicionar card</button></div>';
+        return;
+      }
+      el.innerHTML = '<div class="cards-grid">' + cards.map((c, i) => {
+        const name = (c.name && (c.name.pt || c.name.en)) || c._rawName || 'Sem nome';
+        const cat = CATEGORIES.find(x => x.key === c._category) || { icon: '📍', label: c._category || 'Outro' };
+        const photoCount = (c.photos || []).filter(Boolean).length;
+        const isSelected = selectedIndices.has(i);
+        return `<div class="card-row ${isSelected ? 'card-selected' : ''}" onclick="openEditModal(${i})">
+      <input type="checkbox" class="card-checkbox" ${isSelected ? 'checked' : ''} onclick="toggleCardSelect(${i}, event)" title="Selecionar">
+      <span style="font-size:20px; flex-shrink:0;" aria-hidden="true">${cat.icon}</span>
+      <div class="card-row-info">
+        <div class="card-row-name">${name}</div>
+        <div class="card-row-meta">${cat.label}${photoCount ? ' · ' + photoCount + ' foto' + (photoCount > 1 ? 's' : '') : ''}</div>
+      </div>
+      <div class="card-row-actions">
+        <button class="btn-sm" onclick="event.stopPropagation(); openEditModal(${i})" title="Editar"><i class="ti ti-edit" aria-hidden="true"></i></button>
+        <button class="btn-sm btn-danger" onclick="event.stopPropagation(); deleteCard(${i})" title="Excluir"><i class="ti ti-trash" aria-hidden="true"></i></button>
+      </div>
+    </div>`;
+      }).join('') + '</div>';
+    }
+
+    function deleteCard(i) {
+      if (confirm('Excluir este card?')) {
+        cards.splice(i, 1);
+        renderCardsList();
+      }
+    }
+
+    function openAddModal() {
+      editingIndex = -1;
+      photosList = [''];
+      renderModal(null);
+      openModal('Novo card');
+    }
+
+    function openEditModal(i) {
+      editingIndex = i;
+      const c = cards[i];
+      photosList = c.photos && c.photos.length ? [...c.photos] : [''];
+      renderModal(c);
+      openModal('Editar card');
+    }
+
+    function openModal(title) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-container').style.display = 'block';
+      document.getElementById('modal-status').textContent = '';
+      document.getElementById('modal-save-btn').disabled = false;
+    }
+
+    function closeModal() {
+      document.getElementById('modal-container').style.display = 'none';
+    }
+
+    function handleOverlayClick(e) {
+      if (e.target.classList.contains('modal-overlay')) closeModal();
+    }
+
+    function renderModal(card) {
+      const namePT = card ? (card.name && card.name.pt) || '' : '';
+      const nameEN = card ? (card.name && card.name.en) || '' : '';
+      const nameES = card ? (card.name && card.name.es) || '' : '';
+      const descPT = card ? (card.description && card.description.pt) || '' : '';
+      const descEN = card ? (card.description && card.description.en) || '' : '';
+      const descES = card ? (card.description && card.description.es) || '' : '';
+      const addr = card ? card.address || '' : '';
+      const maps = card ? card.mapsUrl || '' : '';
+      const selCat = card ? card._category || 'outro' : 'outro';
+      const selSub = card ? card._subcategory || '' : '';
+      const body = document.getElementById('modal-body');
+      body.innerHTML = `
+    <div class="field-group">
+      <span class="section-divider">Informações básicas</span>
+    </div>
+    <div class="field-group">
+      <label class="field-label">Categoria</label>
+      <div class="cat-selector" id="cat-selector">
+        ${CATEGORIES.map(c => `<span class="cat-chip ${c.key === selCat ? 'selected' : ''}" onclick="selectCat(this,'${c.key}')" data-key="${c.key}">${c.icon} ${c.label}</span>`).join('')}
+      </div>
+    </div>
+    <div class="field-group">
+      <label class="field-label">ID único</label>
+      <input type="text" id="f-id" value="${card ? card.id || '' : ''}" placeholder="ex: r1, a3...">
+      <span class="field-hint">Identificador interno do card no JSON exportado. Gerado automaticamente se deixado em branco.</span>
+    </div>
+    <div class="field-group">
+      <label class="field-label">Endereço</label>
+      <input type="text" id="f-address" value="${addr}" placeholder="ex: R. XV de Novembro, 123 - Centro">
+    </div>
+    <div class="field-group">
+      <label class="field-label">Link Google Maps</label>
+      <input type="url" id="f-maps" value="${maps}" placeholder="https://maps.google.com/?q=...">
+    </div>
+
+    <div class="field-group">
+      <span class="section-divider">Nome do local</span>
+    </div>
+    <div class="translate-section">
+      <div class="translate-header">
+        <span class="translate-title">Nomes por idioma</span>
+        <button class="btn-sm" id="translate-name-btn" onclick="translateNames()" style="font-size:11px;">
+          <i class="ti ti-sparkles" aria-hidden="true"></i> Traduzir auto
+        </button>
+      </div>
+      <div class="translate-fields">
+        <div class="translate-lang"><span class="lang-tag">PT</span><input type="text" id="f-name-pt" value="${namePT}" placeholder="Nome em português" style="flex:1;"></div>
+        <div class="translate-lang"><span class="lang-tag">EN</span><input type="text" id="f-name-en" value="${nameEN}" placeholder="Name in English" style="flex:1;"></div>
+        <div class="translate-lang"><span class="lang-tag">ES</span><input type="text" id="f-name-es" value="${nameES}" placeholder="Nombre en español" style="flex:1;"></div>
+      </div>
+    </div>
+
+    <div class="field-group">
+      <span class="section-divider">Descrição</span>
+    </div>
+    <div class="translate-section">
+      <div class="translate-header">
+        <span class="translate-title">Descrições por idioma</span>
+        <button class="btn-sm" id="translate-desc-btn" onclick="translateDescs()">
+          <i class="ti ti-sparkles" aria-hidden="true"></i> Traduzir auto
+        </button>
+      </div>
+      <div class="translate-fields">
+        <div class="translate-lang"><span class="lang-tag">PT</span><textarea id="f-desc-pt" placeholder="Descrição em português" style="flex:1;">${descPT}</textarea></div>
+        <div class="translate-lang"><span class="lang-tag">EN</span><textarea id="f-desc-en" placeholder="Description in English" style="flex:1;">${descEN}</textarea></div>
+        <div class="translate-lang"><span class="lang-tag">ES</span><textarea id="f-desc-es" placeholder="Descripción en español" style="flex:1;">${descES}</textarea></div>
+      </div>
+    </div>
+
+    <div class="field-group">
+      <span class="section-divider">Fotos</span>
+      <div class="field-hint" style="margin-bottom:6px;">URLs das fotos (pode ter 1 ou mais)</div>
+      <div class="photos-list" id="photos-list"></div>
+      <button class="btn-sm" style="margin-top:6px; align-self:flex-start;" onclick="addPhoto()">
+        <i class="ti ti-plus" aria-hidden="true"></i> Adicionar foto
+      </button>
+    </div>
+
+  `;
+      renderPhotos();
+      selectCatState(selCat);
+    }
+
+    function selectCat(el, key) {
+      document.querySelectorAll('.cat-chip').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+    }
+
+    function selectCatState(key) {
+      document.querySelectorAll('.cat-chip').forEach(c => {
+        c.classList.toggle('selected', c.dataset.key === key);
+      });
+    }
+
+    function getSelectedCat() {
+      const sel = document.querySelector('.cat-chip.selected');
+      return sel ? sel.dataset.key : 'outro';
+    }
+
+    function renderPhotos() {
+      const el = document.getElementById('photos-list');
+      if (!el) return;
+      el.innerHTML = photosList.map((p, i) => `
+    <div class="photo-row">
+      <input type="url" value="${p}" placeholder="https://..." oninput="photosList[${i}] = this.value">
+      <button class="btn-sm btn-danger" onclick="removePhoto(${i})" title="Remover"><i class="ti ti-trash" aria-hidden="true"></i></button>
+    </div>
+  `).join('');
+    }
+
+    function addPhoto() { photosList.push(''); renderPhotos(); }
+    function removePhoto(i) { photosList.splice(i, 1); if (!photosList.length) photosList = ['']; renderPhotos(); }
+
+    function renderLinks() {
+      const el = document.getElementById('links-list');
+      if (!el) return;
+      el.innerHTML = linksList.map((l, i) => `
+    <div class="link-row">
+      <input type="text" value="${l.label || ''}" placeholder="Label (ex: Site oficial)" oninput="linksList[${i}].label = this.value" style="flex:0.6;">
+      <input type="url" value="${l.url || ''}" placeholder="https://..." oninput="linksList[${i}].url = this.value" style="flex:1;">
+      <button class="btn-sm btn-danger" onclick="removeLink(${i})"><i class="ti ti-trash" aria-hidden="true"></i></button>
+    </div>
+  `).join('');
+    }
+
+    function addLink() { linksList.push({ label: '', url: '' }); renderLinks(); }
+    function removeLink(i) { linksList.splice(i, 1); if (!linksList.length) linksList = [{ label: '', url: '' }]; renderLinks(); }
+
+    function renderTags() {
+      const container = document.getElementById('tags-input');
+      if (!container) return;
+      const field = document.getElementById('tag-field');
+      container.innerHTML = '';
+      tagsList.forEach((t, i) => {
+        const span = document.createElement('span');
+        span.className = 'tag-item';
+        span.innerHTML = `${t} <button onclick="removeTag(${i})" title="Remover">×</button>`;
+        container.appendChild(span);
+      });
+      container.appendChild(field || Object.assign(document.createElement('input'), {
+        type: 'text', id: 'tag-field', className: 'tag-input-field',
+        placeholder: 'Digite e pressione Enter...',
+        onkeydown: handleTagKey
+      }));
+      if (!document.getElementById('tag-field')) {
+        const inp = document.createElement('input');
+        inp.type = 'text'; inp.id = 'tag-field'; inp.className = 'tag-input-field';
+        inp.placeholder = 'Digite e pressione Enter...';
+        inp.addEventListener('keydown', handleTagKey);
+        container.appendChild(inp);
+      }
+    }
+
+    function handleTagKey(e) {
+      if (e.key === 'Enter' || e.key === ',') {
+        e.preventDefault();
+        const val = e.target.value.trim().toLowerCase().replace(/,/g, '');
+        if (val && !tagsList.includes(val)) { tagsList.push(val); renderTags(); }
+        e.target.value = '';
+      } else if (e.key === 'Backspace' && e.target.value === '' && tagsList.length) {
+        tagsList.pop(); renderTags();
+      }
+    }
+
+    function removeTag(i) { tagsList.splice(i, 1); renderTags(); }
+
+    function setStatus(msg, type) {
+      const el = document.getElementById('modal-status');
+      el.textContent = msg;
+      el.className = 'status-bar' + (type ? ' status-' + type : '');
+    }
+
+    async function translateNames() {
+      const ptVal = document.getElementById('f-name-pt').value.trim();
+      if (!ptVal) { setStatus('Preencha o nome em PT primeiro', 'error'); return; }
+      const btn = document.getElementById('translate-name-btn');
+      btn.innerHTML = '<span class="spinner"></span>';
+      btn.disabled = true;
+      setStatus('Traduzindo nomes...', '');
+      try {
+        const result = await callClaude(`Traduza o nome de local turístico abaixo para inglês e espanhol. Nomes próprios em português que não têm tradução direta devem ser mantidos como estão ou adaptados naturalmente. Retorne APENAS JSON válido no formato: {"en":"...","es":"..."}\n\nNome PT: ${ptVal}`);
+        const json = JSON.parse(result.replace(/```json|```/g, '').trim());
+        document.getElementById('f-name-en').value = json.en || '';
+        document.getElementById('f-name-es').value = json.es || '';
+        setStatus('Nomes traduzidos!', 'success');
+      } catch (e) { setStatus('Erro na tradução: ' + e.message, 'error'); }
+      btn.innerHTML = '<i class="ti ti-sparkles" aria-hidden="true"></i> Traduzir auto';
+      btn.disabled = false;
+    }
+
+    async function translateDescs() {
+      const ptVal = document.getElementById('f-desc-pt').value.trim();
+      if (!ptVal) { setStatus('Preencha a descrição em PT primeiro', 'error'); return; }
+      const btn = document.getElementById('translate-desc-btn');
+      btn.innerHTML = '<span class="spinner"></span>';
+      btn.disabled = true;
+      setStatus('Traduzindo descrições...', '');
+      try {
+        const result = await callClaude(`Traduza a descrição de local turístico abaixo para inglês e espanhol. Mantenha o tom natural e turístico. Retorne APENAS JSON válido no formato: {"en":"...","es":"..."}\n\nDescrição PT: ${ptVal}`);
+        const json = JSON.parse(result.replace(/```json|```/g, '').trim());
+        document.getElementById('f-desc-en').value = json.en || '';
+        document.getElementById('f-desc-es').value = json.es || '';
+        setStatus('Descrições traduzidas!', 'success');
+      } catch (e) { setStatus('Erro na tradução: ' + e.message, 'error'); }
+      btn.innerHTML = '<i class="ti ti-sparkles" aria-hidden="true"></i> Traduzir auto';
+      btn.disabled = false;
+    }
+
+    async function callClaude(prompt) {
+      const res = await fetch('http://127.0.0.1:3131/v1/messages', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          model: 'claude-sonnet-4-20250514',
+          max_tokens: 1000,
+          messages: [{ role: 'user', content: prompt }]
+        })
+      });
+      if (!res.ok) throw new Error('Erro HTTP ' + res.status);
+      const data = await res.json();
+      const textBlock = data.content && data.content.find(b => b.type === 'text');
+      if (!textBlock) throw new Error('Resposta vazia da API');
+      return textBlock.text;
+    }
+
+    function saveCard() {
+      const namePT = document.getElementById('f-name-pt').value.trim();
+      if (!namePT) { setStatus('Nome em português é obrigatório', 'error'); return; }
+      const photos = photosList.filter(p => p.trim());
+      const card = {
+        id: document.getElementById('f-id').value.trim() || ('c' + Date.now()),
+        name: {
+          pt: namePT,
+          en: document.getElementById('f-name-en').value.trim() || namePT,
+          es: document.getElementById('f-name-es').value.trim() || namePT,
+        },
+        description: {
+          pt: document.getElementById('f-desc-pt').value.trim(),
+          en: document.getElementById('f-desc-en').value.trim(),
+          es: document.getElementById('f-desc-es').value.trim(),
+        },
+        address: document.getElementById('f-address').value.trim(),
+        mapsUrl: document.getElementById('f-maps').value.trim(),
+        photos: photos.length ? photos : undefined,
+        _category: getSelectedCat(),
+      };
+      if (!card.photos) delete card.photos;
+      if (editingIndex >= 0) cards[editingIndex] = card;
+      else cards.push(card);
+      renderCardsList();
+      closeModal();
+    }
+
+    function buildExportJSON() {
+      const root = {};
+      cards.forEach(card => {
+        const catKey = card._category || 'outro';
+        const catMeta = CATEGORIES.find(c => c.key === catKey) || { icon: '📍' };
+        if (!root[catKey]) root[catKey] = { icon: catMeta.icon, places: [] };
+        const place = {
+          id: card.id,
+          name: card.name,
+          description: card.description,
+          address: card.address,
+          mapsUrl: card.mapsUrl,
+        };
+        if (card.photos && card.photos.length) place.photos = card.photos;
+        root[catKey].places.push(place);
+      });
+      return root;
+    }
+
+    function showExport() {
+      const json = buildExportJSON();
+      const formatted = JSON.stringify(json, null, 2);
+      document.getElementById('json-preview-box').textContent = formatted;
+      document.getElementById('export-status').textContent = '';
+      showScreen('export');
+    }
+
+    function copyJSON() {
+      const text = document.getElementById('json-preview-box').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        document.getElementById('export-status').textContent = 'Copiado!';
+        document.getElementById('export-status').className = 'status-bar status-success';
+      });
+    }
+
+    function downloadJSON() {
+      const json = buildExportJSON();
+      const blob = new Blob(['const DATA = ' + JSON.stringify(json, null, 2) + ';'], { type: 'application/javascript' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'data.js';
+      a.click();
+      document.getElementById('export-status').textContent = 'Arquivo baixado!';
+      document.getElementById('export-status').className = 'status-bar status-success';
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,358 @@
+{
+    "parques": {
+        "icon": "🌿",
+        "places": [
+            {
+                "id": "c1781113698453",
+                "name": {
+                    "pt": "Parque Náutico",
+                    "en": "Nautical Park",
+                    "es": "Parque Náutico"
+                },
+                "description": {
+                    "pt": "Os frequentadores dizem que este parque é excelente, bonito, limpo e bem cuidado, oferecendo amplo espaço para caminhadas, corridas e ciclismo, com uma pista de 5 km. Eles também destacam a atmosfera agradável e tranquila, tornando-o ideal para passeios em família, piqueniques e para apreciar a natureza. Apreciam o estacionamento conveniente e a presença de guardas municipais, especialmente nos fins de semana.",
+                    "en": "Visitors say this park is excellent, beautiful, clean, and well-maintained, offering plenty of space for walking, running, and cycling, with a 5 km track. They also highlight its pleasant and peaceful atmosphere, making it ideal for family outings, picnics, and enjoying nature. Visitors appreciate the convenient parking and the presence of municipal guards, especially on weekends.",
+                    "es": "Los visitantes afirman que este parque es excelente, hermoso, limpio y bien cuidado, ofreciendo amplios espacios para caminar, correr y andar en bicicleta, con una pista de 5 km. También destacan su ambiente agradable y tranquilo, lo que lo convierte en un lugar ideal para paseos en familia, picnics y para disfrutar de la naturaleza. Los visitantes valoran el estacionamiento conveniente y la presencia de guardias municipales, especialmente durante los fines de semana."
+                },
+                "address": "Av. Mal. Floriano Peixoto, s/n - Boqueirão, Curitiba - PR, 81730-000",
+                "mapsUrl": "https://maps.app.goo.gl/t9YdQDvqFdH8xePGA",
+                "photos": [
+                    "https://mid.curitiba.pr.gov.br/2021/00322814.jpg",
+                    "https://mid-noticias.curitiba.pr.gov.br/2021/00330383.jpg"
+                ]
+            },
+            {
+                "id": "c1781113994025",
+                "name": {
+                    "pt": "Parque São José",
+                    "en": "São José Park",
+                    "es": "Parque São José"
+                },
+                "description": {
+                    "pt": "As pessoas dizem que este parque é magnífico e bem cuidado, oferecendo amplo espaço verde, playgrounds para crianças e áreas dedicadas para animais de estimação. Os visitantes destacam os banheiros limpos, o estacionamento conveniente e espaçoso, e a disponibilidade de churrasqueiras. Eles também apreciam a atmosfera familiar e as oportunidades para diversas atividades ao ar livre, como caminhada, corrida e piquenique.",
+                    "en": "Visitors say this park is magnificent and well-maintained, offering expansive green areas, playgrounds for children, and dedicated spaces for pets. They highlight the clean restrooms, convenient and spacious parking, and the availability of barbecue facilities. Visitors also appreciate the family-friendly atmosphere and the opportunities for various outdoor activities, such as walking, running, and picnicking.",
+                    "es": "Los visitantes afirman que este parque es magnífico y está muy bien cuidado, ofreciendo amplias áreas verdes, parques infantiles para niños y espacios dedicados para mascotas. Destacan los baños limpios, el estacionamiento cómodo y espacioso, y la disponibilidad de parrillas para asados. Los visitantes también valoran el ambiente familiar y las oportunidades para realizar diversas actividades al aire libre, como caminar, correr y hacer picnics."
+                },
+                "address": "Av. das Torres, 100 - Uberaba, São José dos Pinhais - PR, 83005-450",
+                "mapsUrl": "https://maps.app.goo.gl/B6xbkTbTNZhFJgLV9",
+                "photos": [
+                    "https://mid-noticias.curitiba.pr.gov.br/2022/00360315.jpg",
+                    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/4e/94/1f/amanhecer-no-parque-sao.jpg?w=1200&h=1200&s=1",
+                    "https://www.bandab.com.br/wp-content/uploads/2017/08/17-DSC_7397-960x635.jpg"
+                ]
+            }
+        ]
+    },
+    "zoologico": {
+        "icon": "🦁",
+        "places": [
+            {
+                "id": "c1781115431290",
+                "name": {
+                    "pt": "Zoológico Municipal de Curitiba",
+                    "en": "Curitiba Municipal Zoo",
+                    "es": "Zoológico Municipal de Curitiba"
+                },
+                "description": {
+                    "pt": "Os visitantes elogiam consistentemente este zoológico como um ótimo lugar para ver uma grande variedade de animais bem cuidados, com muitos apreciando particularmente a área felina recém-reformada. Eles também destacam o benefício da entrada gratuita e apreciam as instalações limpas, incluindo banheiros e bebedouros. Algumas avaliações mencionam que as exibições de animais podem ser esparsas.",
+                    "en": "Visitors consistently praise this zoo as a great place to see a wide variety of well-cared-for animals, with many especially appreciating the newly renovated feline area. They also highlight the benefit of free admission and appreciate the clean facilities, including restrooms and drinking fountains. Some reviews mention that animal sightings can occasionally be limited.",
+                    "es": "Los visitantes elogian constantemente este zoológico como un excelente lugar para observar una gran variedad de animales bien cuidados, y muchos destacan especialmente la renovada área de felinos. También resaltan el beneficio de la entrada gratuita y valoran las instalaciones limpias, incluidos los baños y los bebederos. Algunas reseñas mencionan que la presencia visible de animales puede ser limitada en ciertas áreas."
+                },
+                "address": "R. João Miqueletto, 1500 - Alto Boqueirão, Curitiba - PR, 81860-270",
+                "mapsUrl": "https://maps.app.goo.gl/hcZHvcNnZmEdVjiX7",
+                "photos": [
+                    "https://mid-noticias.curitiba.pr.gov.br/2021/00326739.jpg",
+                    "https://mid-noticias.curitiba.pr.gov.br/2023/00371979.jpg"
+                ]
+            }
+        ]
+    },
+    "shoppings": {
+        "icon": "🛍️",
+        "places": [
+            {
+                "id": "c1781114420365",
+                "name": {
+                    "pt": "Shopping São José",
+                    "en": "São José Shopping Mall",
+                    "es": "Shopping São José"
+                },
+                "description": {
+                    "pt": "Os frequentadores dizem que este shopping oferece uma ampla variedade de lojas e uma boa praça de alimentação com diversas opções. Eles também destacam o ambiente limpo e organizado, incluindo banheiros bem cuidados e estacionamento amplo. Os visitantes mencionam que a equipe oferece excelente serviço e suporte, tornando-o um lugar agradável para famílias.",
+                    "en": "Visitors say this shopping mall offers a wide variety of stores and a good food court with several dining options. They also highlight the clean and organized environment, including well-maintained restrooms and ample parking. Visitors mention that the staff provides excellent service and support, making it a pleasant place for families.",
+                    "es": "Los visitantes afirman que este centro comercial ofrece una amplia variedad de tiendas y una buena zona de comidas con diversas opciones gastronómicas. También destacan el ambiente limpio y organizado, incluyendo baños bien cuidados y un amplio estacionamiento. Los visitantes mencionan que el personal brinda un excelente servicio y atención, convirtiéndolo en un lugar agradable para las familias."
+                },
+                "address": "Rua Dona Izabel A Redentora, 1434 - Centro, São José dos Pinhais - PR, 83005-010",
+                "mapsUrl": "https://maps.app.goo.gl/Ho3YswweupffrujC7",
+                "photos": [
+                    "https://media.gazetadopovo.com.br/2024/08/17065824/shopping-sao-jose-divulgacao-1200x720.jpg",
+                    "https://i.ibb.co/N1cVkb5/musica-e-brinde-personalizado-para-dia-dos-pais-no-shopping-sao-jose-2.jpg"
+                ]
+            }
+        ]
+    },
+    "agencia_viagem": {
+        "icon": "✈️",
+        "places": [
+            {
+                "id": "c1781114990615",
+                "name": {
+                    "pt": "Confidence - Agência de Viagens",
+                    "en": "Confidence Travel Agency",
+                    "es": "Confidence - Agencia de Viajes"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta agência de viagens pelo atendimento atencioso e pelo suporte oferecido durante o planejamento de suas viagens. Muitos visitantes elogiam a variedade de opções de destinos, pacotes turísticos e serviços personalizados para diferentes perfis de viajantes. Os frequentadores também mencionam a facilidade no processo de reserva e a disposição da equipe em auxiliar com dúvidas e necessidades específicas, tornando a experiência de organização da viagem mais prática e tranquila.",
+                    "en": "Customers highlight this travel agency for its attentive service and the support provided throughout the travel planning process. Many clients praise the wide range of destinations, tour packages, and personalized services available for different types of travelers. Visitors also mention the ease of the booking process and the team's willingness to assist with questions and specific needs, making the travel planning experience more convenient and stress-free.",
+                    "es": "Los clientes destacan esta agencia de viajes por su atención personalizada y el apoyo brindado durante la planificación de sus viajes. Muchos elogian la amplia variedad de destinos, paquetes turísticos y servicios adaptados a diferentes perfiles de viajeros. Los visitantes también mencionan la facilidad del proceso de reserva y la disposición del equipo para ayudar con dudas y necesidades específicas, haciendo que la organización del viaje sea más práctica y tranquila."
+                },
+                "address": "Av. Rocha Pombo - Aeroporto, São José dos Pinhais - PR, 83010-620",
+                "mapsUrl": "https://maps.app.goo.gl/JeMVLTdypnyeWf4J6",
+                "photos": [
+                    "imagesCards/AgViagem.png"
+                ]
+            }
+        ]
+    },
+    "farmacia": {
+        "icon": "💊",
+        "places": [
+            {
+                "id": "c1781119298393",
+                "name": {
+                    "pt": "Panvel Farmácias",
+                    "en": "Panvel Pharmacies",
+                    "es": "Farmacias Panvel"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta farmácia pela ampla variedade de medicamentos, produtos de higiene, beleza e cuidados pessoais. Muitos visitantes elogiam o ambiente organizado e a facilidade para encontrar os produtos desejados. Os frequentadores também mencionam o atendimento cordial da equipe e a praticidade dos serviços oferecidos, tornando a experiência de compra rápida, confortável e conveniente para o dia a dia.",
+                    "en": "Customers highlight this pharmacy for its wide selection of medications, hygiene products, beauty items, and personal care products. Many visitors praise the organized environment and the ease of finding the products they need. Shoppers also mention the friendly service provided by the staff and the convenience of the services offered, making the shopping experience quick, comfortable, and practical for everyday needs.",
+                    "es": "Los clientes destacan esta farmacia por su amplia variedad de medicamentos, productos de higiene, belleza y cuidado personal. Muchos visitantes elogian el ambiente organizado y la facilidad para encontrar los productos que buscan. Los usuarios también mencionan la atención amable del personal y la practicidad de los servicios ofrecidos, lo que hace que la experiencia de compra sea rápida, cómoda y conveniente para el día a día."
+                },
+                "address": "Rua Dona Izabel A Redentora, 2270 - Centro, São José dos Pinhais - PR, 83005-010",
+                "mapsUrl": "https://maps.app.goo.gl/gVQJvoRTLXnFz8Me9",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFK1xCZqsGS2hJSA4-OgzJXxwqmx25m16aq1--ySCUwRxxGyaX40QK4_MlpM-UDthpSFl0hyA3hIv7XzA4pyD4LUSXprjgAPYyE9OGACR8bhjZdHuRG48MjOdPN7SZ8s5SSM2MqR0g0ZihQ=w408-h725-k-no"
+                ]
+            },
+            {
+                "id": "c1781119441207",
+                "name": {
+                    "pt": "Farmácias Nissei",
+                    "en": "Nissei Pharmacies",
+                    "es": "Farmacias Nissei"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta farmácia pela diversidade de medicamentos, produtos de saúde, higiene e bem-estar disponíveis. Muitos visitantes elogiam a organização do ambiente e a praticidade na busca por produtos do dia a dia. Os frequentadores também mencionam o atendimento prestativo da equipe e a conveniência dos serviços oferecidos, tornando o local uma opção confiável para cuidados com a saúde e compras rápidas.",
+                    "en": "Customers highlight this pharmacy for its wide range of medications, health products, hygiene items, and wellness products. Many visitors praise the organized environment and the convenience of finding everyday essentials. Customers also mention the helpful service provided by the staff and the convenience of the services offered, making it a reliable option for healthcare needs and quick purchases.",
+                    "es": "Los clientes destacan esta farmacia por la diversidad de medicamentos, productos de salud, higiene y bienestar disponibles. Muchos visitantes elogian la organización del ambiente y la facilidad para encontrar productos de uso diario. Los usuarios también mencionan la atención servicial del personal y la conveniencia de los servicios ofrecidos, convirtiéndola en una opción confiable para el cuidado de la salud y las compras rápidas."
+                },
+                "address": "Rua Dona Izabel A Redentora, 2320 - Centro, São José dos Pinhais - PR, 83005-010",
+                "mapsUrl": "https://maps.app.goo.gl/GPKaLZMBJMk3SVYQA",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE_JLiqiOVcWv8E4K801B0x0p-s9Yj9KooPiDxe8V9p2eI4oB-jtoKR3KDElYxFYJjsGCyjGPJ-Vs-Ge6oxhPIA9ogmC98A-cyCRifMGerLLKRCHVh7z3GPEQwKS8-B9zpAcMrg-rt-pmKR=w408-h544-k-no"
+                ]
+            },
+            {
+                "id": "c1781292824851",
+                "name": {
+                    "pt": "Droga Raia",
+                    "en": "Droga Raia",
+                    "es": "Droga Raia"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta farmácia pela ampla variedade de medicamentos, produtos de saúde, beleza e cuidados pessoais. Muitos visitantes elogiam a organização das prateleiras e a facilidade para encontrar itens essenciais no dia a dia. Os frequentadores também mencionam o atendimento atencioso da equipe e a praticidade dos serviços oferecidos, tornando o local uma opção conveniente e confiável para compras rápidas e cuidados com a saúde.",
+                    "en": "Customers highlight this pharmacy for its wide selection of medications, health products, beauty items, and personal care products. Many visitors praise the well-organized shelves and the ease of finding everyday essentials. Customers also mention the attentive service provided by the staff and the convenience of the services offered, making it a practical and reliable option for quick purchases and healthcare needs.",
+                    "es": "Los clientes destacan esta farmacia por su amplia variedad de medicamentos, productos de salud, belleza y cuidado personal. Muchos visitantes elogian la organización de los estantes y la facilidad para encontrar artículos esenciales para el día a día. Los usuarios también mencionan la atención dedicada del personal y la practicidad de los servicios ofrecidos, lo que la convierte en una opción conveniente y confiable para compras rápidas y el cuidado de la salud."
+                },
+                "address": "R. Visc. do Rio Branco, 2146 - Centro, São José dos Pinhais - PR, 83005-420",
+                "mapsUrl": "https://maps.app.goo.gl/uP5SNcVCoz8M1p659",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEjkA2YOFp3wvHbHSFNodiIMhYXm3aLyJtQ4HXSWMsPO2oNoLcHMn6vAPAqQEXqx3zUl6iuQ9ljTvwdOY9H3WthXu0a_eE7P44DRZDXj8JWfoztEp_kn-JUNz9uHsAmqoJHoluR=w408-h306-k-no"
+                ]
+            },
+            {
+                "id": "c1781292958593",
+                "name": {
+                    "pt": "Farmácias Unipreço",
+                    "en": "Farmácias Unipreço",
+                    "es": "Farmácias Unipreço"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta farmácia pela boa variedade de medicamentos, produtos de higiene e itens de cuidados pessoais. Muitos visitantes elogiam os preços competitivos e a praticidade para realizar compras do dia a dia. Os frequentadores também mencionam o atendimento cordial da equipe e a organização do ambiente, tornando o local uma opção conveniente para cuidados com a saúde e bem-estar.",
+                    "en": "Customers highlight this pharmacy for its good variety of medications, hygiene products, and personal care items. Many visitors praise the competitive prices and the convenience for everyday shopping. Customers also mention the friendly service provided by the staff and the organized environment, making it a convenient option for healthcare and wellness needs.",
+                    "es": "Los clientes destacan esta farmacia por su buena variedad de medicamentos, productos de higiene y artículos de cuidado personal. Muchos visitantes elogian los precios competitivos y la practicidad para realizar compras del día a día. Los usuarios también mencionan la atención cordial del personal y la organización del ambiente, convirtiéndola en una opción conveniente para el cuidado de la salud y el bienestar."
+                },
+                "address": "R. Barão do Cerro Azul, 1235 - Centro, São José dos Pinhais - PR, 83005-430",
+                "mapsUrl": "https://maps.app.goo.gl/3ddnaCzumqCcjWYo9",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFUDk0p4gvOIzAwaEAqWvZlaNRBXTT28-X4WWUpDCB3TfBT4TdmhNIeXwAhu7L_2vPz6Y5dVfAz7qX5P5oSXvoW6ZPGZRhgehV01hkoJZXar-fkfQ-POSGhX1HezWpwE3AWgS3y=w408-h306-k-no"
+                ]
+            },
+            {
+                "id": "c1781293087792",
+                "name": {
+                    "pt": "Forte Farma",
+                    "en": "Forte Farma",
+                    "es": "Forte Farma"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta farmácia pela variedade de medicamentos, produtos de saúde e itens de cuidados pessoais disponíveis. Muitos visitantes elogiam a praticidade no atendimento e a facilidade para encontrar produtos essenciais para o dia a dia. Os frequentadores também mencionam a cordialidade da equipe e o ambiente organizado, tornando o local uma opção confiável para compras rápidas e cuidados com a saúde.",
+                    "en": "Customers highlight this pharmacy for its variety of medications, health products, and personal care items. Many visitors praise the efficient service and the ease of finding essential everyday products. Customers also mention the friendliness of the staff and the organized environment, making it a reliable option for quick purchases and healthcare needs.",
+                    "es": "Los clientes destacan esta farmacia por la variedad de medicamentos, productos de salud y artículos de cuidado personal disponibles. Muchos visitantes elogian la practicidad en la atención y la facilidad para encontrar productos esenciales para el día a día. Los usuarios también mencionan la cordialidad del personal y el ambiente organizado, convirtiéndola en una opción confiable para compras rápidas y el cuidado de la salud."
+                },
+                "address": "R. Ten. Djalma Dutra, 125 - Loja 01 - São Cristóvão, São José dos Pinhais - PR, 83030-640",
+                "mapsUrl": "https://maps.app.goo.gl/KEQZvZCJo1quUMvn7",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHMvr7wmdVqTiVtN9LnxUo6VDm_Bf_capN5phl8BU-u8RLajlYWMDtR9eq9yK-IKm52oeOQ4kplSyKI71oyp348gfS8UrlvoYnuMaaP4YOSFoxWhRUifGHCMp-3RK6z5I8emIlwxLdF6KN4=w408-h544-k-no"
+                ]
+            }
+        ]
+    },
+    "restaurantes": {
+        "icon": "🍽️",
+        "places": [
+            {
+                "id": "c1781118686191",
+                "name": {
+                    "pt": "Pizzaria Baggio",
+                    "en": "Baggio Pizzeria",
+                    "es": "Pizzería Baggio"
+                },
+                "description": {
+                    "pt": "Os frequentadores elogiam as pizzas deliciosas desta pizzaria, destacando a excelente qualidade, os recheios saborosos e as massas leves e crocantes. Apreciam também o ambiente acolhedor e agradável, tornando-o um ótimo local para jantares em família. Os clientes ressaltam a equipe atenciosa e o bom serviço, mencionando a conveniência do estacionamento disponível.\n\nMais de 80 sabores de pizzas, além de calzones e massas, em típica cantina italiana com ambiente acolhedor.",
+                    "en": "Visitors praise the delicious pizzas served at this pizzeria, highlighting the excellent quality, flavorful toppings, and light, crispy crusts. They also appreciate the warm and inviting atmosphere, making it a great place for family dinners. Customers frequently mention the attentive staff and good service, as well as the convenience of the available parking.\"\n\n\"With more than 80 pizza flavors, as well as calzones and pasta dishes, this traditional Italian-style restaurant offers a cozy and welcoming dining experience.",
+                    "es": "Los visitantes elogian las deliciosas pizzas de esta pizzería, destacando su excelente calidad, los sabrosos ingredientes y las masas ligeras y crujientes. También valoran el ambiente acogedor y agradable, que la convierte en un excelente lugar para cenas familiares. Los clientes resaltan la atención del personal y el buen servicio, además de la comodidad del estacionamiento disponible.\nCon más de 80 sabores de pizza, además de calzones y pastas, esta tradicional cantina italiana ofrece una experiencia gastronómica cálida y acogedora."
+                },
+                "address": "R. Visc. do Rio Branco, 2189 - Centro, São José dos Pinhais - PR, 83005-420",
+                "mapsUrl": "https://maps.app.goo.gl/FfzNXHH8VpAijFNM7",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHObHLdGvGsjzh3rvecd4GGF--HpcvbdZ0ptRuLEMss5zSGEZTvpyN09bWecbmcb-EsFTYVTaUSfoBj2wkfs2PTrlkdtfO7r8Y1dwzJwbFBGPf8RFpr0LEmMYUHKXAK-WBVo10oQw=w243-h174-n-k-no-nu",
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGjlgqxPpI64ix5PKWE-QFpLUx8jWtlFeM5SuYMbcbssrfAf_7d8nxsnKPSwUqET-rPTxpk3vMzOEU-HW5dpcZIGh0WklSHNNv14d65gO1U87h_vQ5G1gyOK6cu2sTKctz1159CkA=w243-h174-n-k-no-nu",
+                    "data:image/jpeg;base64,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"
+                ]
+            },
+            {
+                "id": "c1781118826861",
+                "name": {
+                    "pt": "Bambino Mio",
+                    "en": "Bambino Mio",
+                    "es": "Bambino Mio"
+                },
+                "description": {
+                    "pt": "Os frequentadores dizem que as massas e os pratos de carne deste restaurante italiano são deliciosos e autênticos. Mencionam a parmegiana excepcional e os risotos saborosos. Ressaltam também o tamanho generoso das porções, que oferecem um bom custo-benefício, apesar dos preços mais altos. Os clientes elogiam consistentemente o serviço impecável, atencioso e amigável, além da atmosfera aconchegante e agradável.",
+                    "en": "Customers say the pasta dishes and meat specialties at this Italian restaurant are delicious and authentic. They frequently mention the exceptional chicken parmigiana and flavorful risottos. Visitors also highlight the generous portion sizes, which provide good value despite the higher prices. Guests consistently praise the impeccable, attentive, and friendly service, as well as the cozy and pleasant atmosphere.",
+                    "es": "Los clientes afirman que las pastas y los platos de carne de este restaurante italiano son deliciosos y auténticos. Mencionan con frecuencia la excepcional parmigiana y los sabrosos risottos. Los visitantes también destacan el tamaño generoso de las porciones, que ofrecen una buena relación calidad-precio a pesar de los precios más elevados. Los clientes elogian constantemente el servicio impecable, atento y amable, así como el ambiente acogedor y agradable."
+                },
+                "address": "R. Marcelino Nogueira, 775 - Centro, São José dos Pinhais - PR, 83005-370",
+                "mapsUrl": "https://maps.app.goo.gl/16feZw4AW1r1PFWEA",
+                "photos": [
+                    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/55/d0/bf/bambino-mio.jpg?w=900&h=-1&s=1",
+                    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/8a/22/61/bambino-mio.jpg?w=800&h=500&s=1"
+                ]
+            },
+            {
+                "id": "c1781119067531",
+                "name": {
+                    "pt": "Velha Napolitana",
+                    "en": "Velha Napolitana",
+                    "es": "Velha Napolitana"
+                },
+                "description": {
+                    "pt": "Os frequentadores dizem que as carnes saborosas e de alta qualidade desta churrascaria, incluindo picanha e filé mignon, são excelentes. Apreciam a variedade de cortes e os deliciosos acompanhamentos, como risotos e salada tropical. Destacam também o serviço excepcional e atencioso da equipe, descrita como cordial e eficiente. Os clientes mencionam que, embora o preço seja alto, a experiência geral e a qualidade fazem valer cada centavo.",
+                    "en": "Visitors say that the flavorful, high-quality meats served at this steakhouse, including picanha and filet mignon, are excellent. They appreciate the variety of cuts and the delicious side dishes, such as risottos and tropical salad. Guests also highlight the exceptional and attentive service provided by the staff, describing them as friendly and efficient. Customers mention that although the prices are high, the overall experience and quality make it worth every penny.",
+                    "es": "Los visitantes afirman que las carnes sabrosas y de alta calidad de esta churrasquería, incluyendo picaña y filete mignon, son excelentes. Aprecian la variedad de cortes y los deliciosos acompañamientos, como risottos y ensalada tropical. También destacan el servicio excepcional y atento del personal, descrito como amable y eficiente. Los clientes mencionan que, aunque los precios son elevados, la experiencia general y la calidad hacen que valga cada centavo."
+                },
+                "address": "Av. Rui Barbosa, 8371 - Centro, São José dos Pinhais - PR, 83040-550",
+                "mapsUrl": "https://maps.app.goo.gl/sk3tx7f9wiMPnyie7",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH54V1IsAw2McNJW2UwYZmO8sppoGvXMzgbrxCeYqj-7z3AdvabyW7wTCAtl4LoM1hxPc7k2vJ60npDZ9nmsuzpQHrRZEpBKCYW_ygQVFbGWGaeGJoRUdyXOK2ddUjjx2MyQNYtDg=w408-h305-k-no",
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFupBYj4ZTHmE_MhtVx30sniyJqZbML-Rj8BFYnZ8EYRSugfWgZ6dnpFV4_88vrEnFbQK6Mgxrrmye4hhMQeH5l1xAQ8dd-cvFPHUyEWPoOwOo4ovJOrKCEKnOwRoRnUN2GFj4=w243-h406-n-k-no-nu",
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGpsD0mSdR1DMV5WRbzreLLo-76YScXGJDUI4YCXAIkPhOi107rYB7m8bHn09wL5twdKHVJr5n9eT8Ava5t4ufvmA95bUhsXwnqkjNfWVKdZodXwseu1ZBWUr6FxzJ8mIE0HWfL=w243-h406-n-k-no-nu"
+                ]
+            }
+        ]
+    },
+    "hospital": {
+        "icon": "🏥",
+        "places": [
+            {
+                "id": "c1781293222487",
+                "name": {
+                    "pt": "Centro Hospitalar Nossa Saúde - Unidade São José dos Pinhais",
+                    "en": "Centro Hospitalar Nossa Saúde – São José dos Pinhais Unit",
+                    "es": "Centro Hospitalar Nossa Saúde – Unidad São José dos Pinhais"
+                },
+                "description": {
+                    "pt": "Os visitantes destacam este centro clínico pela estrutura organizada e pelos serviços de saúde oferecidos em diferentes especialidades. Muitos pacientes elogiam o ambiente limpo e a qualidade do atendimento prestado pela equipe médica e profissionais de apoio. Os frequentadores também mencionam a atenção no cuidado com os pacientes e a eficiência nos serviços, tornando o local uma referência confiável para cuidados com a saúde.",
+                    "en": "Visitors highlight this clinical center for its well-organized facilities and the healthcare services offered across various specialties. Many patients praise the clean environment and the quality of care provided by the medical team and support staff. Visitors also mention the attentive patient care and the efficiency of the services, making it a trusted reference for healthcare needs.",
+                    "es": "Los visitantes destacan este centro clínico por su estructura organizada y los servicios de salud ofrecidos en diversas especialidades. Muchos pacientes elogian el ambiente limpio y la calidad de la atención brindada por el equipo médico y los profesionales de apoyo. Los usuarios también mencionan la dedicación en el cuidado de los pacientes y la eficiencia de los servicios, convirtiéndolo en una referencia confiable para el cuidado de la salud."
+                },
+                "address": "R. Barão do Cerro Azul, 830 - Centro, São José dos Pinhais - PR, 83005-430",
+                "mapsUrl": "https://maps.app.goo.gl/jKAfXtZ3gCELMdn17",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEL3PwDCqzeHexDd0OrRJySVQU5wX0HBMZVNfcgkG8YBWfy6asujxe7CPO1ygPB3SJi5vIEODekP950CNbQLvTxpo8HGckxHGTJl9TQOY4TMP-gSZXsojivYrQPzo_xKmjI9XBkgou6A7I=w408-h272-k-no"
+                ]
+            },
+            {
+                "id": "c1781293623082",
+                "name": {
+                    "pt": "Hospital Novaclínica",
+                    "en": "Hospital Novaclínica",
+                    "es": "Hospital Novaclínica"
+                },
+                "description": {
+                    "pt": "Os visitantes destacam este hospital pela estrutura bem organizada e pela variedade de serviços de saúde disponíveis. Muitos pacientes elogiam o atendimento atencioso da equipe médica e dos profissionais de apoio, além do ambiente limpo e acolhedor. Os frequentadores também mencionam a eficiência nos atendimentos e o cuidado dedicado aos pacientes, tornando o local uma opção confiável para cuidados médicos e bem-estar.",
+                    "en": "Visitors highlight this hospital for its well-organized facilities and the wide range of healthcare services available. Many patients praise the attentive care provided by the medical team and support staff, as well as the clean and welcoming environment. Visitors also mention the efficiency of the services and the dedicated care given to patients, making it a reliable option for medical care and well-being.",
+                    "es": "Los visitantes destacan este hospital por su estructura bien organizada y la variedad de servicios de salud disponibles. Muchos pacientes elogian la atención dedicada del equipo médico y de los profesionales de apoyo, además del ambiente limpio y acogedor. Los usuarios también mencionan la eficiencia en la atención y el cuidado dedicado a los pacientes, convirtiéndolo en una opción confiable para la atención médica y el bienestar."
+                },
+                "address": "R. XV de Novembro, 2316 - Centro, São José dos Pinhais - PR, 83005-000",
+                "mapsUrl": "https://maps.app.goo.gl/vR7wpm4p7SrWNbTcA",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFutSfz7--6G3BGAVdas_LxSL7tE_R3h8_BGMnwaYoX2d2XNx25Mx7tBjEPh7E87allLLreIDQvRTwGb7_mkbtuSRAcmETbiZNuOHR7ITVbn2lu59zs2nX4f5yp6zwHDOs0OgNyi0VxJOQ=w408-h544-k-no"
+                ]
+            },
+            {
+                "id": "c1781293728049",
+                "name": {
+                    "pt": "UPA Unidade de Atendimento Avançado Rui Barbosa",
+                    "en": "UPA Advanced Care Unit Rui Barbosa",
+                    "es": "UPA Unidad de Atención Avanzada Rui Barbosa"
+                },
+                "description": {
+                    "pt": "Os visitantes destacam esta unidade de atendimento pela praticidade no acesso a serviços de urgência e emergência. Muitos pacientes elogiam a dedicação da equipe de atendimento e o suporte prestado durante os cuidados médicos. Os frequentadores também mencionam a estrutura funcional e a importância da unidade para atendimentos rápidos, tornando o local uma referência essencial para assistência em saúde na região.",
+                    "en": "Visitors highlight this care unit for the convenience of accessing urgent and emergency medical services. Many patients praise the dedication of the healthcare team and the support provided during medical care. Visitors also mention the functional facilities and the importance of the unit for fast assistance, making it an essential reference for healthcare support in the region.",
+                    "es": "Los visitantes destacan esta unidad de atención por la practicidad en el acceso a servicios de urgencia y emergencia. Muchos pacientes elogian la dedicación del equipo de atención y el apoyo brindado durante la asistencia médica. Los usuarios también mencionan la estructura funcional y la importancia de la unidad para atenciones rápidas, convirtiéndola en una referencia esencial para la asistencia sanitaria en la región."
+                },
+                "address": "Av. Rui Barbosa, 10471 - Aristocrata, São José dos Pinhais - PR, 83025-094",
+                "mapsUrl": "https://maps.app.goo.gl/hRvYPVmRpyDc8GfJ8",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEoteabEu-Z-iwD7WRG8Nj8904jzJiTKNiybc-uJhFx0oVsJjqwXSFh_DtZLz0xJ6etxyjzDXCI-4gDqDG3xqrR7dmy9lenalJyNhOvzQvWE5gwFXV_XxVstR_XhafWb5ryI9GiSNNLZdD_=w408-h544-k-no"
+                ]
+            }
+        ]
+    },
+    "Outro": {
+        "icon": "📍",
+        "places": [
+            {
+                "id": "c1781293972390",
+                "name": {
+                    "pt": "Travelex Confidence - Câmbio",
+                    "en": "Travelex Confidence - Exchange",
+                    "es": "Travelex Confidence - Cambio"
+                },
+                "description": {
+                    "pt": "Os clientes destacam esta casa de câmbio pela praticidade na compra e venda de moedas estrangeiras, além da variedade de serviços financeiros voltados para viajantes. Muitos visitantes elogiam o atendimento atencioso da equipe e a clareza nas orientações durante as transações. Os frequentadores também mencionam a agilidade no serviço e a confiança no atendimento, tornando o local uma opção conveniente para operações de câmbio e planejamento de viagens internacionais.",
+                    "en": "Customers highlight this exchange office for the convenience of buying and selling foreign currencies, as well as the variety of financial services tailored for travelers. Many visitors praise the attentive service provided by the staff and the clear guidance during transactions. Customers also mention the speed of service and the trustworthiness of the assistance, making it a convenient option for currency exchange operations and international travel planning.",
+                    "es": "Los clientes destacan esta casa de cambio por la practicidad en la compra y venta de monedas extranjeras, además de la variedad de servicios financieros orientados a los viajeros. Muchos visitantes elogian la atención dedicada del personal y la claridad en las orientaciones durante las transacciones. Los usuarios también mencionan la rapidez del servicio y la confianza en la atención, convirtiéndola en una opción conveniente para operaciones de cambio y la planificación de viajes internacionales."
+                },
+                "address": "Rua Dona Izabel A Redentora, 1434 - Loja 243 Shopping - Centro, São José dos Pinhais - PR, 83005-010",
+                "mapsUrl": "https://maps.app.goo.gl/ShBFJ37me2jW33QA8",
+                "photos": [
+                    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGoXWV9cmjA6v9yJsfkncNBK1Y6y9kWLcYFcVwmakmm1Pc5txyqDDXJbgtM43YhNka14GVo-c8mnKGrqauSoMFMDRsJKrBnYftzpyzWPfkDd_OgUzrAtQKjgU3ROQ7Ij5SNjMqMYg=w408-h306-k-no"
+                ]
+            }
+        ]
+    }
+}
