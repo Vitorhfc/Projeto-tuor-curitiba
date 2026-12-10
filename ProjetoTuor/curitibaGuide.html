@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia Curitiba</title>
+  <link rel="icon" type="image/png" href="./images/icon.png" />
+  <link rel="stylesheet" href="curitibaGuide.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="heroSection">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <br>
+      <h1 class="hero-title">Bem-vindo a <br> Curitiba</h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Descubra os melhores lugares da cidade</p>
+
+      <div class="hero-hotel" id="heroHotel">
+        <div class="hero-hotel-actions">
+          <button class="btn-hero-maps" id="heroBtnMaps">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+              <line x1="9" y1="3" x2="9" y2="18" />
+              <line x1="15" y1="6" x2="15" y2="21" />
+            </svg>
+            <span data-i18n="modal.openMaps">Abrir no Maps</span>
+          </button>
+          <button class="btn-hero-copy" id="heroBtnCopy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span data-i18n="modal.copyAddress">Copiar Endereço</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="lang-switcher">
+      <button class="lang-btn active" data-lang="pt">PT</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+    </nav>
+  </header>
+
+  <!-- FILTROS -->
+  <section class="filters-section">
+    <div class="filters-inner">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.35-4.35" />
+        </svg>
+        <input type="text" id="searchInput" class="search-input" data-i18n-placeholder="search.placeholder"
+          placeholder="Buscar locais..." />
+      </div>
+      <div class="category-pills" id="categoryPills"></div>
+      <button class="pills-toggle" id="pillsToggle" aria-label="Fixar/Desfixar menu" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M12 17v5" />
+          <path
+            d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z" />
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- GRID DE CARDS -->
+  <main class="main-content">
+    <div class="results-count" id="resultsCount"></div>
+    <div class="cards-grid" id="cardsGrid">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Carregando locais...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-category-badge" id="modalCategory"></div>
+
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-address-line" id="modalAddressLine">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span id="modalAddressText"></span>
+      </p>
+
+      <p class="modal-description" id="modalDescription"></p>
+
+      <div class="modal-hours" id="modalHours"></div>
+
+      <div class="modal-actions">
+        <button class="btn-maps" id="btnMaps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+            <line x1="9" y1="3" x2="9" y2="18" />
+            <line x1="15" y1="6" x2="15" y2="21" />
+          </svg>
+          <span data-i18n="modal.openMaps">Abrir no Maps</span>
+        </button>
+        <button class="btn-copy" id="btnCopy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span data-i18n="modal.copyAddress">Copiar Endereço</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p data-i18n="footer.text">Guia oficial para visitantes e congressistas</p>
+  </footer>
+
+  <script src="curitibaGuide.js"></script>
+</body>
+
+</html>

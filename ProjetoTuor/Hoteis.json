@@ -1,0 +1,64 @@
+{
+  "hoteis": {
+    "icon": "🏨",
+    "places": [
+      {
+        "id": "1",
+        "corDoHotel": "verde",
+        "name": {
+          "pt": "Hotel Cassino Tower Curitiba Aeroporto By Nacional Inn",
+          "en": "Hotel Cassino Tower Curitiba Aeroporto By Nacional Inn",
+          "es": "Hotel Cassino Tower Curitiba Aeroporto By Nacional Inn"
+        },
+        "description": {
+          "pt": "Os frequentadores dizem que este hotel oferece quartos confortáveis, espaçosos e limpos, com excelentes chuveiros, além de um delicioso e variado buffet de café da manhã. Eles também destacam a equipe atenciosa, o ótimo custo-benefício e a localização conveniente perto do aeroporto com amplo estacionamento. Algumas avaliações mencionam que o serviço pode ser lento.",
+          "en": "Guests say this hotel offers comfortable, spacious, and clean rooms, with excellent showers and a delicious, varied breakfast buffet. They also highlight the attentive staff, great value for money, and the convenient location near the airport with ample parking. Some reviews mention that service can occasionally be slow.",
+          "es": "Los huéspedes afirman que este hotel ofrece habitaciones cómodas, amplias y limpias, con excelentes duchas y un delicioso y variado buffet de desayuno. También destacan la atención del personal, la excelente relación calidad-precio y la ubicación conveniente cerca del aeropuerto con amplio estacionamiento. Algunas reseñas mencionan que el servicio puede ser lento en ocasiones."
+        },
+        "address": "R. Barão do Cerro Azul, 261 - Águas Belas, São José dos Pinhais - PR, 83005-430",
+        "mapsUrl": "https://maps.app.goo.gl/hyW1uE9TZ2wZdHTE7",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-proxy/ALd4DhG627wtK88j2IV_TyQP4UWJqnMVcQcGNt2fXSxILZvw2cRa09MrPD626ZK4g7KOW23MGEoyJ3fLjKhmlvf8E30iuZ5qSQNuNtg1Aaymv4g7gQe1QmlIdT7_n6I3c-67v9Md6c0ZBb0V9MO2-mHUmyk1ZlKDaub7t-mfUMqGL04t34LNzD5uUENa=w427-h240-k-no"
+        ]
+      },
+      {
+        "id": "2",
+        "corDoHotel": "azul",
+        "name": {
+          "pt": "Rio Hotel by Bourbon Curitiba Aeroporto",
+          "en": "Rio Hotel by Bourbon Curitiba Aeroporto",
+          "es": "Rio Hotel by Bourbon Curitiba Aeroporto"
+        },
+        "description": {
+          "pt": "Os frequentadores dizem que este hotel oferece quartos espaçosos e limpos com camas confortáveis, excelente isolamento acústico e banheiros bem cuidados com chuveiros excelentes. Eles também destacam o buffet de café da manhã delicioso e variado, incluindo uma opção de \"petit café\" mais cedo, e o estacionamento coberto gratuito e conveniente. Os visitantes apreciam a equipe simpática e atenciosa e o excelente custo-benefício geral.",
+          "en": "Guests say this hotel offers spacious and clean rooms with comfortable beds, excellent soundproofing, and well-maintained bathrooms with excellent showers. They also highlight the delicious and varied breakfast buffet, including an earlier “petit café” option, as well as the convenient free covered parking. Visitors appreciate the friendly and attentive staff and the hotel’s excellent overall value for money.",
+          "es": "Los huéspedes afirman que este hotel ofrece habitaciones amplias y limpias, con camas cómodas, excelente aislamiento acústico y baños bien cuidados con excelentes duchas. También destacan el delicioso y variado buffet de desayuno, incluyendo una opción de “petit café” más temprano, además del estacionamiento cubierto gratuito y conveniente. Los visitantes valoran la amabilidad y atención del personal, así como la excelente relación calidad-precio del hotel."
+        },
+        "address": "Av. Rocha Pombo, 2564 - Águas Belas, São José dos Pinhais - PR, 83010-620",
+        "mapsUrl": "https://maps.app.goo.gl/EbhLzFQ1LgFMQkwc7",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFU0H4RsZ4eQkY6areX8cgkOss7N992K9x0QaSXlHmHpQrxnercbKADrjs1kLb7JsKzPsy8xLMk8zSjV5lUZRWWsqYQp3LoKzWy1hb1ZXf9Cj0mLZl-KmmrPgDplpc-F2a2rD8a=w408-h274-k-no"
+        ]
+      },
+      {
+        "id": "3",
+        "corDoHotel": "roxo",
+        "name": {
+          "pt": "Bourbon Dom Ricardo Curitiba | Aeroporto Hotel",
+          "en": "Bourbon Dom Ricardo Curitiba | Aeroporto Hotel",
+          "es": "Bourbon Dom Ricardo Curitiba | Aeroporto Hotel"
+        },
+        "description": {
+          "pt": "Os visitantes dizem que este hotel oferece quartos excelentes, limpos e confortáveis, além de um café da manhã delicioso e variado. Eles também destacam o serviço impecável da equipe e a localização conveniente, especialmente para acesso ao aeroporto. Apreciam os preços justos pela qualidade das acomodações e da gastronomia.",
+          "en": "Guests say this hotel offers excellent, clean, and comfortable rooms, along with a delicious and varied breakfast. They also highlight the impeccable service provided by the staff and the convenient location, especially for airport access. Visitors appreciate the fair prices considering the quality of the accommodations and dining experience.",
+          "es": "Los huéspedes afirman que este hotel ofrece habitaciones excelentes, limpias y cómodas, además de un desayuno delicioso y variado. También destacan el servicio impecable del personal y la ubicación conveniente, especialmente para el acceso al aeropuerto. Los visitantes valoran los precios justos en relación con la calidad del alojamiento y la gastronomía."
+        },
+        "address": "Av. Rocha Pombo, 2400 - Águas Belas, São José dos Pinhais - PR, 83010-620",
+        "mapsUrl": "https://maps.app.goo.gl/nvA5KDrvZJogtF9F8",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFGrwdb7kMK2IAymKkcnYLSZZu1rKCO-tbPs4kx6_LSA5AP_JH_EfldtEZW6Vo_yEvFidxt26SwErJp7YA3_uVTJu9WxW82z_5X5XOpjhLcy7WdQbQPx4QNanwpBcv4XQTVgcI=w408-h272-k-no"
+        ]
+      }
+    ]
+  }
+}
